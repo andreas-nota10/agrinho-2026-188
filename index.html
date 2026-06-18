@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agrinho 2026 — Liderança, Inovação e Sustentabilidade no Campo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <header class="topo">
+    <div class="logo">Agrinho <span>2026</span></div>
+    <nav aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#economia">Economia</a>
+      <a href="#dados">Dados</a>
+      <a href="#agronomia">Agronomia</a>
+      <a href="#sustentabilidade">Sustentabilidade</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <span class="badge">O Futuro do Campo</span>
+      <h1>Agro Forte, Conectado e Sustentável</h1>
+      <p>Unindo a tradição da terra à vanguarda tecnológica para alimentar o mundo e preservar o amanhã.</p>
+      <div class="hero-buttons">
+        <a href="#economia" class="btn-primary">Explorar Impacto</a>
+        <a href="#sustentabilidade" class="btn-secondary">Práticas Verdes</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="economia" class="secao">
+    <div class="secao-header">
+      <span class="subtitulo">Macroeconomia</span>
+      <h2>O Impacto Vital da Agricultura na Economia</h2>
+      <p class="texto-introducao">
+        O agronegócio brasileiro não é apenas um setor de produção; é a espinha dorsal do desenvolvimento econômico do país, garantindo estabilidade comercial e segurança alimentar global.
+      </p>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <div class="card-icon">📈</div>
+        <h3>Participação no PIB</h3>
+        <p>O complexo agroindustrial representa quase 25% de toda a riqueza gerada no Brasil, equilibrando a balança comercial nacional.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">💼</div>
+        <h3>Geração de Empregos</h3>
+        <p>Responsável por 1 em cada 3 empregos no país. Desde a pesquisa científica no laboratório até a logística internacional de distribuição.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🌍</div>
+        <h3>Liderança Global</h3>
+        <p>O Brasil lidera as exportações mundiais de soja, café, açúcar e carne bovina, abastecendo mais de 1 bilhão de pessoas globalmente.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="dados" class="secao bg-alt">
+    <div class="secao-header center">
+      <span class="subtitulo">Dados Estatísticos</span>
+      <h2>Estrutura de Produção e Mercado</h2>
+    </div>
+
+    <div class="dados-layout">
+      <div class="chart-container">
+        <canvas id="chart"></canvas>
+      </div>
+      
+      <div class="dados-texto">
+        <h3>Entendendo a Matriz Econômica</h3>
+        <p>Embora o setor de Serviços detenha a maior fatia nominal do PIB, o Agronegócio atua como o motor tracionador dos demais setores. A demanda por insumos químicos, maquinário pesado (Indústria) e serviços de crédito, transporte e tecnologia (Serviços) é gerada diretamente pelo campo.</p>
+        
+        <div class="faq-container">
+          <details class="faq-item">
+            <summary>Qual o custo médio de produção por hectare?</summary>
+            <div class="resposta">O investimento estimado varia entre R$ 5.000 e R$ 9.000 por hectare. Esse valor engloba sementes de alta tecnologia, fertilizantes, defensivos biológicos e o diesel para o maquinário de precisão.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Como o câmbio afeta a rentabilidade do produtor?</summary>
+            <div class="resposta">Como as commodities agrícolas são cotadas em dólares, a valorização da moeda estrangeira aumenta o faturamento nas exportações, mas também eleva o custo dos fertilizantes importados.</div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="agronomia" class="secao">
+    <div class="secao-header">
+      <span class="subtitulo">Ciência e Pesquisa</span>
+      <h2>A Influência da Agronomia Moderna</h2>
+      <p class="texto-introducao">
+        A agronomia deixou de ser uma prática puramente mecânica para se tornar uma ciência de dados de alta precisão.
+      </p>
+    </div>
+
+    <div class="flip-grid">
+      <div class="flip-card" onclick="flip(this)" role="button" tabindex="0">
+        <div class="flip-card-inner">
+          <div class="front">
+            <div class="flip-icon">🛰️</div>
+            <h3>Tecnologia de Precisão</h3>
+            <span class="hint">Clique para expandir</span>
+          </div>
+          <div class="back">
+            <h3>Monitoramento Avançado</h3>
+            <p>Uso de satélites, drones com câmeras multiespectrais e sensores de solo de IoT que permitem aplicar água e nutrientes na quantidade exata, evitando desperdícios.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card" onclick="flip(this)" role="button" tabindex="0">
+        <div class="flip-card-inner">
+          <div class="front">
+            <div class="flip-icon">🌱</div>
+            <h3>Manejo do Solo</h3>
+            <span class="hint">Clique para expandir</span>
+          </div>
+          <div class="back">
+            <h3>Saúde da Terra</h3>
+            <p>Análises químicas e microbiológicas profundas aliadas ao Plantio Direto garantem a conservação da matéria orgânica, fixação de carbono e proteção contra erosões.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card" onclick="flip(this)" role="button" tabindex="0">
+        <div class="flip-card-inner">
+          <div class="front">
+            <div class="flip-icon">🧬</div>
+            <h3>Biotecnologia</h3>
+            <span class="hint">Clique para expandir</span>
+          </div>
+          <div class="back">
+            <h3>Genética Evolutiva</h3>
+            <p>Desenvolvimento de cultivares adaptadas ao estresse hídrico (seca) e resistentes a pragas locais, reduzindo a dependência de defensivos químicos sintéticos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sustentabilidade" class="secao bg-alt">
+    <div class="secao-header">
+      <span class="subtitulo">Responsabilidade</span>
+      <h2>Sustentabilidade e Regeneração no Campo</h2>
+    </div>
+
+    <div class="sustentabilidade-conteudo">
+      <div class="sustentabilidade-texto">
+        <p class="texto">
+          O grande desafio do século XXI é aumentar a produção de alimentos sem expandir a área desmatada. O agro moderno responde a isso através da <strong>intensificação sustentável</strong>: produzir mais no mesmo espaço usando inteligência biológica.
+        </p>
+        
+        <div class="Destaques-sustentaveis">
+          <div class="destaque-item">
+            <h4>ILPF</h4>
+            <p>Integração Lavoura-Pecuária-Floresta otimiza a terra e zera o balanço de carbono.</p>
+          </div>
+          <div class="destaque-item">
+            <h4>Bioinsumos</h4>
+            <p>Uso de bactérias e fungos benéficos para substituir fertilizantes químicos tradicionais.</p>
+          </div>
+        </div>
+
+        <div class="faq-container">
+          <details class="faq-item">
+            <summary>Como o setor mitiga as mudanças climáticas?</summary>
+            <div class="resposta">Através do sequestro de carbono no solo promovido pelas pastagens bem manejadas e pelo plantio de florestas comerciais integradas à produção de grãos.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>O que significa rastreabilidade alimentar?</summary>
+            <div class="resposta">É a capacidade de monitorar o alimento desde a semente no campo até a prateleira do supermercado por meio de códigos QR e Blockchain, garantindo que o produto não veio de áreas desmatadas.</div>
+          </details>
+        </div>
+      </div>
+
+      <div class="imagem-container">
+        <img src="" alt="Insira aqui o link da imagem sobre agricultura sustentável e tecnologia" class="img-placeholder">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">Agrinho <span>2026</span></div>
+      <p>Projeto de Conscientização e Desenvolvimento Tecnológico do Agronegócio Sustentável.</p>
+      <div class="footer-copy">&copy; 2026 Agrinho. Todos os direitos reservados.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
